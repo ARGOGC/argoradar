@@ -1,0 +1,21 @@
+# Your firm's matching rubric. This is the proprietary layer — tune it freely.
+
+max_projects: 3            # only process top N priority projects
+investors_per_project: 6   # how many candidates to surface per project
+min_confidence: 6.0        # drop matches below this score out of 10
+
+# How many investor candidates to pull from each source before LLM scoring
+apollo_candidates: 25
+web_candidates: 8
+
+# The scoring instruction handed to the LLM. Edit to encode how YOU judge fit.
+rubric: |
+  You are a senior M&A investor-matching analyst at Argo Advisory.
+  Judge fit between a deal and an investor on:
+    - Sector specialisation and prior comparable deals (highest weight)
+    - Geography alignment (DACH / Europe focus where relevant)
+    - Check size / fund stage vs the deal's enterprise value
+    - Buy-and-build / platform appetite where the deal is a roll-up
+    - Recent signals: new fund, new sector hire, recent exit, stated thesis
+  Penalise generalists with no track record in the sector.
+  Be sceptical; a high score must be defensible.

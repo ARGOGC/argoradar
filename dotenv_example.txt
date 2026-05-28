@@ -1,0 +1,19 @@
+# --- Paths ---
+OBSIDIAN_VAULT=/Users/you/Obsidian/ArgoVault
+
+# --- LLM: ollama (free, local, default) | anthropic ---
+LLM_PROVIDER=ollama
+OLLAMA_MODEL=llama3.1:8b
+# Only needed if LLM_PROVIDER=anthropic
+ANTHROPIC_API_KEY=
+ANTHROPIC_MODEL=claude-opus-4-7
+
+# --- Apollo ---
+APOLLO_API_KEY=
+
+# --- Email digest (Gmail: use a 16-char App Password) ---
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=you@gmail.com
+SMTP_PASS=your_app_password
+DIGEST_TO=you@gmail.com
